@@ -1,0 +1,26 @@
+CardName,CardClass,Attack,Health,CardType,Wins,Losses,WinRate
+Holy Smite,Paladin,0,0,Spell,71,137,34.65%
+Lightwarden,Paladin,9,11,Monster,66,96,41.02%
+Squire,Paladin,5,15,Monster,75,143,34.55%
+Crushing Warcry,Warrior,0,0,Spell,87,111,44.52%
+Frenzied Duelist,Warrior,8,7,Monster,72,83,46.67%
+Ironhand,Warrior,15,5,Monster,121,80,59.36%
+Colossal Warlord,Warrior,15,15,Monster,76,34,68.42%
+Shieldwarden,Paladin,7,10,Monster,58,52,52.68%
+Swordmaster,Paladin,14,17,Monster,76,30,70.91%
+Shieldlord,Paladin,14,12,Monster,50,7,87.07%
+Shieldward,Warrior,6,16,Monster,49,59,45.50%
+Raging Juggernaut,Warrior,10,9,Monster,27,20,56.48%
+Observer,Wizard,0,25,Monster,37,79,32.05%
+Glacial Dart,Wizard,0,0,Spell,128,104,55.11%
+Seer,Wizard,3,6,Monster,15,43,25.86%
+Apprentice,Wizard,6,14,Monster,107,125,46.17%
+Archmage,Wizard,18,12,Monster,72,46,61.02%
+Firebolt,Wizard,0,0,Spell,56,61,47.90%
+Chain Lightning,Wizard,0,0,Spell,42,15,73.68%
+Deadeye,Rogue,45,8,Monster,45,15,73.44%
+Quickstab,Rogue,0,0,Spell,108,118,48.00%
+Streetknife,Rogue,7,13,Monster,122,116,51.23%
+Loneblade,Rogue,10,10,Monster,125,57,67.99%
+Trickster,Rogue,15,4,Monster,68,56,54.51%
+Backstab,Rogue,0,0,Spell,59,56,51.16%

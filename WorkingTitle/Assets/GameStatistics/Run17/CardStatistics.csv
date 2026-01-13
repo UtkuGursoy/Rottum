@@ -1,0 +1,113 @@
+CardName,CardClass,Category,Attack,Health,CardType,Tag1,Tag2,Wins,Losses,WinRate
+Young Man,Rogue,Basic,7,13,Monster,,,1127,521,67.31%
+Stench,Trash,Basic,0,0,Spell,Decrease_Attack_Opponent,,1351,470,66.77%
+Flower,Botanist,Basic,8,17,Monster,,,938,501,64.11%
+Young Man,Paladin,Basic,5,25,Monster,,,785,432,63.47%
+Rice,Chef,Basic,8,11,Monster,,,901,586,60.12%
+Attack,Paladin,Basic,0,0,Spell,Deal_Damage,,740,497,59.09%
+Trash,Trash,Basic,8,9,Monster,,,1183,922,55.45%
+Stab,Rogue,Basic,0,0,Spell,Deal_Damage_To_Monster,,839,708,53.84%
+Cook,Chef,Basic,0,0,Spell,Increase_Attack_Player,Increase_Health_Player,852,775,52.27%
+Storm,Wizard,Basic,0,0,Spell,Deal_Damage_To_All_Opponent_Monsters,,331,322,50.63%
+Fertilizer,Botanist,Basic,0,0,Spell,Increase_Health_Player,,776,817,48.81%
+Student,Wizard,Basic,10,10,Monster,,,456,512,47.25%
+Dog,Zoologist,Basic,9,9,Monster,,,235,383,38.99%
+Hunt,Zoologist,Basic,0,0,Spell,Deal_Damage_To_Lowest_Opponent_Health_Monster,Deal_Damage_To_Lowest_Opponent_Attack_Monster,152,441,28.11%
+Forest,Botanist,BasicBoss,11,21,Monster,,,643,212,74.00%
+Old Man,Rogue,BasicBoss,18,9,Monster,,,593,195,73.80%
+Old Man,Paladin,BasicBoss,14,15,Monster,,,395,166,69.24%
+Spaghetti,Chef,BasicBoss,14,16,Monster,,,526,245,67.50%
+Landfill,Trash,BasicBoss,6,35,Monster,,,676,357,63.38%
+Teacher,Wizard,BasicBoss,16,11,Monster,,,289,191,59.80%
+Lion,Zoologist,BasicBoss,19,8,Monster,,,139,164,46.17%
+Sequoia,Botanist,Main,12,19,Monster,Sanctuary,,645,245,71.03%
+Stealthy Outcast,Rogue,Main,3,4,Monster,Ambush,,515,242,66.96%
+Lightwarden,Paladin,Main,9,11,Monster,Cooperative,,772,379,66.31%
+Sharknado,Wizard,Main,8,4,Monster,Harbinger,Spellslinger,464,238,65.94%
+Dancer,Rogue,Main,10,10,Monster,Evasive,,838,416,65.71%
+Banana Peel,Trash,Main,10,10,Monster,Slippery,,769,363,65.52%
+Used Diaper,Trash,Main,11,12,Monster,Stinky,,1158,562,65.36%
+Shieldwarden,Paladin,Main,7,10,Monster,Shield,,394,215,63.50%
+Fish and Chips,Chef,Main,9,11,Monster,Overstuffed,,729,412,63.20%
+Spices,Chef,Main,8,9,Monster,Season,,538,329,61.45%
+Rose Bush,Botanist,Main,2,17,Monster,Thorns,,732,497,58.87%
+Goose,Zoologist,Main,11,3,Monster,Rally,,271,210,55.89%
+Puppy,Zoologist,Main,8,6,Monster,Nestled,,125,226,36.28%
+Frostblast,Wizard,Main,0,0,Spell,Deal_Damage_To_Lane,Less_Attacks_Lane_Opponent,184,383,33.87%
+Ironwall,Paladin,Neutral,7,8,Monster,Cooperative,ExtraSwing,33,5,85.90%
+Spellslinger,Neutral,Neutral,10,10,Monster,Spellslinger,,9,1,83.33%
+Regrowth,Neutral,Neutral,10,10,Monster,Regrowth,,36,5,82.98%
+Baobab,Botanist,Neutral,5,20,Monster,Nestled,Regrowth,137,24,81.39%
+Nostalgia,Neutral,Neutral,10,10,Monster,Nostalgia,,86,22,78.07%
+SoloStrider,Neutral,Neutral,10,10,Monster,SoloStrider,,28,8,77.78%
+Slippery,Neutral,Neutral,10,10,Monster,Slippery,,127,36,77.41%
+Shield2,Neutral,Neutral,10,10,Monster,Shield2,,84,24,75.64%
+Poison,Chef,Neutral,0,0,Spell,Deal_Damage_To_Opponent,,106,35,75.18%
+Rot Pile,Trash,Neutral,6,21,Monster,Regrowth,,235,65,74.29%
+Evasive,Neutral,Neutral,10,10,Monster,Evasive,,216,67,74.27%
+Calculated,Neutral,Neutral,10,10,Monster,Calculated,,140,48,74.21%
+Mercenary,Rogue,Neutral,9,9,Monster,Assassin,Lockout,275,89,73.25%
+Holy Knight,Paladin,Neutral,7,11,Monster,Cooperative,Shield,185,67,72.69%
+Jester,Paladin,Neutral,5,6,Monster,Rally,Cooperative,61,22,71.67%
+ExtraSwing,Neutral,Neutral,10,10,Monster,ExtraSwing,,127,50,70.16%
+Deathburst,Neutral,Neutral,10,10,Monster,Deathburst,,72,31,69.34%
+LeftHanded,Neutral,Neutral,10,10,Monster,LeftHanded,,109,47,69.14%
+Erdtree,Botanist,Neutral,4,25,Monster,Shield,,177,74,68.86%
+Ambush,Neutral,Neutral,10,10,Monster,Ambush,,151,69,67.08%
+Swarmer,Neutral,Neutral,10,10,Monster,Swarmer,,34,16,66.98%
+Enrage,Neutral,Neutral,10,10,Monster,Enrage,,125,61,66.67%
+Fireball,Wizard,Neutral,0,0,Spell,Deal_Damage_To_Opponent_Lane,Deal_Damage_To_Opponent,67,34,66.18%
+Assassin,Neutral,Neutral,10,10,Monster,Assassin,,65,31,65.89%
+Thorns,Neutral,Neutral,10,10,Monster,Thorns,,197,97,65.77%
+Deadeye,Rogue,Neutral,40,10,Monster,SingleStrike,Evasive,122,62,65.63%
+Concerned Citizen,Trash,Neutral,6,6,Monster,Recycler,,157,77,65.56%
+Venus Flytrap,Botanist,Neutral,4,9,Monster,Ambush,,183,98,63.89%
+Skunk,Zoologist,Neutral,9,11,Monster,Stinky,Evasive,93,54,62.58%
+Wild Mutt,Zoologist,Neutral,12,15,Monster,Enrage,,73,43,62.30%
+Tiger,Zoologist,Neutral,10,10,Monster,Ambush,,48,29,61.59%
+Trap Hole,Rogue,Neutral,0,5,Monster,Ambush,Evasive,163,98,61.25%
+Call the Void,Wizard,Neutral,0,0,Spell,Deal_Damage_To_All_Monsters,Deal_Damage_To_Opponent,41,26,61.19%
+Harbinger,Neutral,Neutral,10,10,Monster,Harbinger,,92,61,60.13%
+Gorilla,Zoologist,Neutral,7,10,Monster,ExtraSwing,,18,12,60.00%
+Recycler,Neutral,Neutral,10,10,Monster,Recycler,,3,2,58.33%
+Lockout,Neutral,Neutral,10,10,Monster,Lockout,,82,58,58.16%
+Conscriptor,Neutral,Neutral,10,10,Monster,Conscriptor,,84,62,56.75%
+Hexlock,Neutral,Neutral,10,10,Monster,Hexlock,,18,2,56.67%
+Cooperative,Neutral,Neutral,10,10,Monster,Cooperative,,85,64,56.48%
+Nucleus,Neutral,Neutral,10,10,Monster,Nucleus,,110,82,56.42%
+Hollowpath,Neutral,Neutral,10,10,Monster,Hollowpath,,71,59,53.82%
+Overkill,Neutral,Neutral,10,10,Monster,Overkill,,31,28,52.50%
+RightHanded,Neutral,Neutral,10,10,Monster,RightHanded,,115,105,52.07%
+Sanctuary,Neutral,Neutral,10,10,Monster,Sanctuary,,63,59,51.57%
+Vanguard,Paladin,Neutral,3,3,Monster,Shield2,,156,149,51.02%
+Empty Can,Trash,Neutral,4,9,Monster,Rally,,52,52,50.00%
+Seer,Wizard,Neutral,6,5,Monster,Insightful,,82,82,50.00%
+Rampager,Neutral,Neutral,10,10,Monster,Rampager,,30,31,49.24%
+Rally,Neutral,Neutral,10,10,Monster,Rally,,20,21,48.78%
+Carbon Credit,Trash,Neutral,1,1,Monster,Recycler,Insightful,216,230,48.65%
+Researcher,Neutral,Neutral,10,10,Monster,Researcher,,16,18,47.50%
+FullHouse,Neutral,Neutral,10,10,Monster,FullHouse,,59,66,47.46%
+Stinky,Neutral,Neutral,10,10,Monster,Stinky,,47,54,46.73%
+SingleStrike,Neutral,Neutral,10,10,Monster,SingleStrike,,78,91,46.33%
+Shield,Neutral,Neutral,10,10,Monster,Shield,,100,118,46.05%
+Closing Time,Chef,Neutral,0,0,Spell,Less_Attacks_ALL,,66,81,45.07%
+Burger,Chef,Neutral,9,9,Monster,Deathburst,,85,108,44.33%
+OpenRight,Neutral,Neutral,10,10,Monster,OpenRight,,56,77,42.66%
+Normal,Neutral,Neutral,10,10,Monster,Normal,,35,53,40.00%
+Nestled,Neutral,Neutral,10,10,Monster,Nestled,,11,23,39.83%
+Bountiful Harvest,Botanist,Neutral,0,0,Spell,More_Attacks_Player,,57,99,37.86%
+Librarian,Wizard,Neutral,3,4,Monster,Spellslinger,,26,46,37.01%
+Spellproof,Neutral,Neutral,10,10,Monster,Spellproof,,5,9,36.67%
+Challenger,Neutral,Neutral,10,10,Monster,Challenger,,31,56,35.96%
+Verbal Abuse,Chef,Neutral,0,0,Spell,Decrease_Draws_Opponent,Decrease_Attack_Player,34,69,33.80%
+Season,Neutral,Neutral,10,10,Monster,Season,,19,41,33.08%
+Overstuffed,Neutral,Neutral,10,10,Monster,Overstuffed,,33,85,30.30%
+Pigeon,Neutral,Neutral,1,1,Monster,,,4977,16103,26.34%
+Insightful,Neutral,Neutral,10,10,Monster,Insightful,,7,24,25.00%
+Colossal Cactus,Botanist,Trump,20,20,Monster,Thorns,Regrowth,375,56,84.90%
+Elite Assassin,Rogue,Trump,10,12,Monster,Assassin,,364,63,83.15%
+Resting Mammoth,Zoologist,Trump,15,25,Monster,Enrage,Rally,192,46,79.08%
+Shieldlord,Paladin,Trump,9,9,Monster,Shield2,,265,98,71.74%
+Hot Wings,Chef,Trump,14,7,Monster,Deathburst,Season,288,121,69.74%
+Garbage Truck,Trash,Trump,14,14,Monster,Recycler,,417,186,67.21%
+Old Prophet,Wizard,Trump,10,11,Monster,Insightful,Spellslinger,110,83,56.43%

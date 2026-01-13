@@ -1,0 +1,45 @@
+CardName,CardClass,Attack,Health,CardType,Tag1,Tag2,Wins,Losses,WinRate
+Ambusher Elite,Rogue,14,10,Monster,Ambush,,24211,10771,68.63%
+Colossus,Warrior,30,30,Monster,SingleStrike,Cleave,22053,12185,63.70%
+Raging Juggernaut,Barbarian,11,9,Monster,Rampager,,22364,12996,63.02%
+Shieldlord,Paladin,10,9,Monster,Shield2,,21410,12893,61.83%
+Shadow Master,Rogue,18,9,Monster,,,41098,28649,58.65%
+Mountain Giant,Warrior,14,14,Monster,,,40955,28715,58.50%
+Swiftfang,Rogue,10,14,Monster,Stinky,Evasive,20346,14296,58.41%
+DoubleStab,Rogue,0,0,Spell,Deal_Damage,Deal_Damage,40442,28584,58.24%
+Triplet,Barbarian,12,6,Monster,ExtraSwing,,20464,14767,57.90%
+Colossal Warlord,Barbarian,13,18,Monster,,,40428,29609,57.52%
+Dancer,Rogue,13,13,Monster,Evasive,,60099,43907,57.48%
+Loneblade,Rogue,10,10,Monster,Stinky,,19935,14575,57.48%
+Swordmaster,Paladin,13,14,Monster,,,39707,29839,56.84%
+Cleaver,Warrior,15,10,Monster,Cleave,,19872,15044,56.70%
+Axeblood,Barbarian,17,7,Monster,,,19943,15327,56.40%
+Hammerfist,Warrior,30,20,Monster,SingleStrike,,57088,45769,55.24%
+Holy Knight,Paladin,10,10,Monster,Shield,,18698,15631,54.26%
+Blazer,Warrior,13,10,Monster,Overkill,,37835,31924,54.10%
+Ironwall,Paladin,8,11,Monster,Cooperative,Shield,18705,16169,53.52%
+Trained Knight,Paladin,7,8,Monster,Cooperative,ExtraSwing,18614,16086,53.51%
+Deadeye,Rogue,40,5,Monster,SingleStrike,,18297,16122,53.02%
+Furybound,Barbarian,5,14,Monster,ExtraSwing,Enrage,18540,16789,52.43%
+Lightwarden,Paladin,9,11,Monster,Cooperative,,52305,51827,50.22%
+Ironhand,Barbarian,12,5,Monster,,,52097,53231,49.47%
+Ambusher Novice,Rogue,6,6,Monster,Ambush,,17157,17605,49.38%
+Sleeping Dragon,Barbarian,4,16,Monster,Enrage,ExtraSwing,34629,35806,49.18%
+Thump,Barbarian,0,0,Spell,Deal_Damage_Directly,,68673,71134,49.15%
+Battlebaby,Warrior,11,9,Monster,,,50813,53819,48.61%
+Frenzied Duelist,Barbarian,9,9,Monster,Enrage,,51288,54456,48.54%
+Sunder,Warrior,0,0,Spell,Deal_Damage_To_Monster,Deal_Damage,16378,17841,47.97%
+Slashstormer,Barbarian,5,9,Monster,Rampager,ExtraSwing,16777,18457,47.67%
+Vanguard,Paladin,6,1,Monster,Shield2,,16314,18055,47.58%
+Warcry,Barbarian,0,0,Spell,Deal_Damage_To_All_Monsters,,16564,18357,47.51%
+Chopmaster,Warrior,10,4,Monster,Overkill,Cleave,15731,18921,45.57%
+Steelwolf,Warrior,15,12,Monster,Stinky,SingleStrike,15602,18794,45.56%
+Assassin,Rogue,21,7,Monster,Evasive,SingleStrike,15569,18986,45.25%
+Holy Smite,Paladin,0,0,Spell,Deal_Damage,,60311,75076,44.87%
+Streetknife,Rogue,7,13,Monster,,,46363,57491,44.85%
+Carver,Warrior,22,5,Monster,SingleStrike,Cleave,14906,19518,43.59%
+Dualstrike,Warrior,0,0,Spell,Deal_Damage_To_Monster,Deal_Damage_Directly,58243,80049,42.43%
+Shieldwarden,Paladin,5,12,Monster,Shield,,27644,41116,40.65%
+Squire,Paladin,5,22,Monster,,,39457,63242,38.99%
+Backstab,Rogue,0,0,Spell,Deal_Damage_To_Monster,,51371,85104,38.29%
+Holy Explosion,Paladin,0,0,Spell,Deal_Damage_To_All_Monsters,Deal_Damage_To_All_Monsters,7412,27176,22.54%

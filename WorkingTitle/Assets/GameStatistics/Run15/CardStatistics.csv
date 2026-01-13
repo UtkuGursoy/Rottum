@@ -1,0 +1,45 @@
+CardName,CardClass,Category,Attack,Health,CardType,Tag1,Tag2,Wins,Losses,WinRate
+Thump,Barbarian,Basic,0,0,Spell,Deal_Damage_Directly,,116,108,51.69 %
+Ironhand,Barbarian,Basic,12,5,Monster,,,84,84,50.00 %
+Battlebaby,Warrior,Basic,11,9,Monster,,,78,93,45.69 %
+Squire,Paladin,Basic,5,25,Monster,,,72,94,43.92 %
+Holy Smite,Paladin,Basic,0,0,Spell,Deal_Damage,,91,121,43.56 %
+Dualstrike,Warrior,Basic,0,0,Spell,Deal_Damage_To_Monster,Deal_Damage_Directly,93,129,42.34 %
+Streetknife,Rogue,Basic,7,13,Monster,,,64,102,39.20 %
+Backstab,Rogue,Basic,0,0,Spell,Deal_Damage_To_Monster,,73,145,34.48 %
+Colossal Warlord,Barbarian,BasicBoss,13,18,Monster,,,74,41,63.75 %
+Shadow Master,Rogue,BasicBoss,18,9,Monster,,,69,40,62.39 %
+Mountain Giant,Warrior,BasicBoss,14,14,Monster,,,62,49,55.56 %
+Swordmaster,Paladin,BasicBoss,12,16,Monster,,,58,52,52.59 %
+Blazer,Warrior,Main,13,10,Monster,Overkill,,70,42,61.97 %
+Frenzied Duelist,Barbarian,Main,9,11,Monster,Enrage,,104,66,60.80 %
+DoubleStab,Rogue,Main,0,0,Spell,Deal_Damage,Deal_Damage,65,47,57.63 %
+Sleeping Dragon,Barbarian,Main,4,18,Monster,Enrage,ExtraSwing,67,53,55.79 %
+Hammerfist,Warrior,Main,30,20,Monster,SingleStrike,,91,75,54.62 %
+Dancer,Rogue,Main,12,13,Monster,Evasive,,93,79,53.91 %
+Lightwarden,Paladin,Main,9,11,Monster,Cooperative,,69,87,44.51 %
+Shieldwarden,Paladin,Main,5,13,Monster,Shield,,43,63,41.23 %
+Triplet,Barbarian,Neutral,12,6,Monster,ExtraSwing,,38,18,67.54 %
+Cleaver,Warrior,Neutral,15,10,Monster,Cleave,,41,21,65.87 %
+Axeblood,Barbarian,Neutral,17,7,Monster,,,36,23,60.83 %
+Furybound,Barbarian,Neutral,5,14,Monster,ExtraSwing,Enrage,32,23,57.89 %
+Holy Knight,Paladin,Neutral,10,9,Monster,Shield,,30,25,54.10 %
+Ironwall,Paladin,Neutral,7,11,Monster,Cooperative,Shield,31,29,51.61 %
+Warcry,Barbarian,Neutral,0,0,Spell,Deal_Damage_To_All_Monsters,,28,27,50.91 %
+Sunder,Warrior,Neutral,0,0,Spell,Deal_Damage_To_Monster,Deal_Damage,29,29,50.00 %
+Swiftfang,Rogue,Neutral,10,14,Monster,Stinky,Evasive,30,30,50.00 %
+Slashstormer,Barbarian,Neutral,5,9,Monster,Rampager,ExtraSwing,29,30,49.17 %
+Deadeye,Rogue,Neutral,40,5,Monster,SingleStrike,,23,30,43.52 %
+Trained Knight,Paladin,Neutral,7,8,Monster,Cooperative,ExtraSwing,25,34,42.86 %
+Ambusher Novice,Rogue,Neutral,6,6,Monster,Ambush,,23,33,41.53 %
+Assassin,Rogue,Neutral,21,7,Monster,Evasive,SingleStrike,22,32,41.23 %
+Loneblade,Rogue,Neutral,10,10,Monster,Stinky,,24,35,41.13 %
+Chopmaster,Warrior,Neutral,10,4,Monster,Overkill,Cleave,23,34,40.68 %
+Holy Explosion,Paladin,Neutral,0,0,Spell,Deal_Damage_To_All_Monsters,Deal_Damage_To_All_Monsters,24,36,40.32 %
+Carver,Warrior,Neutral,22,5,Monster,SingleStrike,Cleave,21,34,38.60 %
+Steelwolf,Warrior,Neutral,15,12,Monster,Stinky,SingleStrike,21,36,37.70 %
+Vanguard,Paladin,Neutral,6,1,Monster,Shield2,,20,37,35.83 %
+Colossus,Warrior,Trump,30,30,Monster,SingleStrike,Cleave,41,16,70.83 %
+Shieldlord,Paladin,Trump,10,9,Monster,Shield2,,38,16,68.33 %
+Raging Juggernaut,Barbarian,Trump,11,9,Monster,Rampager,,40,22,64.52 %
+Ambusher Elite,Rogue,Trump,14,10,Monster,Ambush,,36,21,62.71 %

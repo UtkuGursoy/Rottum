@@ -1,0 +1,126 @@
+cardName	set	type	cardClass	attack	health	tags	spellText	spellEffect	spellNumbers	ID
+Young Man	Base	Monster	Paladin	3	18					100
+Old Man	Base	Monster	Paladin	12	13					101
+Attack	Base	Spell	Paladin				Deal Damage	Deal_Damage	14	102
+Lightwarden	Base	Monster	Paladin	8	9	Cooperative				103
+Shieldwarden	Base	Monster	Paladin	6	10	Shield				104
+Shieldlord	Base	Monster	Paladin	9	9	Shield2				105
+Vanguard	RPool	Monster	Paladin	3	3	Shield2				106
+Ironwall	RPool	Monster	Paladin	7	8	Cooperative, ExtraSwing				107
+Holy Knight	RPool	Monster	Paladin	6	9	Cooperative, Shield				108
+Jester	RPool	Monster	Paladin	5	6	Rally, Cooperative				109
+Guitar	Base	Monster	RockandRoll	10	9					200
+Piano	Base	Monster	RockandRoll	15	15					201
+Applause	Base	Spell	RockandRoll				Increase Attack of all your monsters	Increase_Attack_Player	11	202
+Bassist	Base	Monster	RockandRoll	10	11	LeftHanded				203
+Technician	Base	Monster	RockandRoll	11	10	RightHanded				204
+Lead Singer	Base	Monster	RockandRoll	35	20	Cleave, SingleStrike				205
+Drummer	RPool	Monster	RockandRoll	15	10	Cleave				206
+Headbanger	RPool	Monster	RockandRoll	10	4	Overkill, Cleave				207
+Rock On!	RPool	Spell	RockandRoll				All your monsters gain 2 extra attacks	More_Attacks_Player	2	208
+Noise Pollution	RPool	Spell	RockandRoll				All your opponent's monster have 1 less attack, your monsters gain 6 atk	Less_Attacks_Opponent, Increase_Attack_Player	1,6	209
+Young Man	Base	Monster	Rogue	7	13					300
+Old Man	Base	Monster	Rogue	18	9					301
+Stab	Base	Spell	Rogue				Deal 20 Damage to a Monster	Deal_Damage_To_Monster	20	302
+Dancer	Base	Monster	Rogue	10	10	Evasive				303
+Stealthy Outcast	Base	Monster	Rogue	3	4	Ambush				304
+Elite Assassin	Base	Monster	Rogue	4	8	Assassin				305
+Double Stab	Base	Spell	Rogue				Deal 9 Damage, 9 to Opponent	Deal_Damage, Deal_Damage_To_Opponent	9,9	306
+Mercenary	RPool	Monster	Rogue	2	3	Assassin, Lockout				307
+Deadeye	RPool	Monster	Rogue	40	4	SingleStrike, Evasive				308
+Trap Hole	RPool	Monster	Rogue	1	5	Ambush, Evasive				309
+Student	RPool	Monster	Wizard	7	8					400
+Teacher	Base	Monster	Wizard	16	11					401
+Storm	Base	Spell	Wizard				Deal 7 to all enemy monsters	Deal_Damage_To_All_Opponent_Monsters	7	402
+Frostblast	Base	Spell	Wizard				Deal 14 to a Lane, they attack 1 less time	Deal_Damage_To_Lane, Less_Attacks_Lane_Opponent	14,1	403
+Sharknado	Base	Monster	Wizard	8	4	Harbinger, Spellslinger				404
+Old Prophet	Base	Monster	Wizard	14	15	Insightful, Spellslinger				405
+Seer	RPool	Monster	Wizard	6	5	Insightful				406
+Fireball	RPool	Spell	Wizard				Deal 15 damage to a Lane, and 5 to opponent	Deal_Damage_To_Opponent_Lane, Deal_Damage_To_Opponent	15,5	407
+Call the Void	RPool	Spell	Wizard				Deal 30 to all monsters	Deal_Damage_To_All_Monsters	30,1	408
+Librarian	RPool	Monster	Wizard	3	4	Spellslinger				409
+Trash	Base	Monster	Trash	8	8					500
+Landfill	Base	Monster	Trash	5	35					501
+Stench	Base	Spell	Trash				Decrease ATK of opponent Monsters	Decrease_Attack_Opponent	6	502
+Used Diaper	Base	Monster	Trash	9	10	Stinky				503
+Banana Peel	Base	Monster	Trash	8	8	Slippery				504
+Garbage Truck	Base	Monster	Trash	7	12	Recycler				505
+Rot Pile	RPool	Monster	Trash	1	16	Regrowth				506
+Carbon Credit	RPool	Monster	Trash	1	1	Recycler, Insightful				507
+Empty Can	RPool	Monster	Trash	4	9	Rally				508
+Concerned Citizen	RPool	Monster	Trash	2	3	Recycler				509
+Dog	Base	Monster	Zoologist	13	7					600
+Lion	Base	Monster	Zoologist	19	8					601
+Hunt	Base	Spell	Zoologist				Deal 12 damage to lowest health, then to lowest ATK	Deal_Damage_To_Lowest_Opponent_Health_Monster, Deal_Damage_To_Lowest_Opponent_Attack_Monster	12,12	602
+Goose	Base	Monster	Zoologist	11	6	Rally				603
+Puppy	Base	Monster	Zoologist	8	5	Nestled				604
+Resting Mammoth	Base	Monster	Zoologist	10	25	Enrage, Rally				605
+Wild Mutt	RPool	Monster	Zoologist	12	15	Enrage				606
+Skunk	RPool	Monster	Zoologist	9	11	Stinky, Evasive				607
+Tiger	RPool	Monster	Zoologist	11	11	Ambush				608
+Gorilla	RPool	Monster	Zoologist	7	10	ExtraSwing				609
+Rice	Base	Monster	Chef	7	9					700
+Spaghetti	Base	Monster	Chef	13	16					701
+Cook	Base	Spell	Chef				5/5 gained by all your monsters	Increase_Attack_Player, Increase_Health_Player	5,5	702
+Fish and Chips	Base	Monster	Chef	9	11	Overstuffed				703
+Spices	Base	Monster	Chef	8	9	Season				704
+Hot Wings	Base	Monster	Chef	14	7	Deathburst, Season				705
+Poison	RPool	Spell	Chef				Deal 15 damage direct	Deal_Damage_To_Opponent	15	706
+Verbal Abuse	RPool	Spell	Chef				Opponent Monsters lose 4 atk, opponent draws less next turn	Decrease_Draws_Opponent, Decrease_Attack_Player	1,4	707
+Closing Time	RPool	Spell	Chef				Every monsters has 2 less attacks, opp monster loses 3 atk	Less_Attacks_ALL, Decrease_Attack_Opponent	2,3	708
+Burger	RPool	Monster	Chef	9	9	Deathburst				709
+Flower	Base	Monster	Botanist	5	16					800
+Forest	Base	Monster	Botanist	8	17					801
+Fertilizer	Base	Spell	Botanist				All your monsters gain 15 health	Increase_Health_Player	25	802
+Rose Bush	Base	Monster	Botanist	2	17	Thorns				803
+Sequoia	Base	Monster	Botanist	8	16	Sanctuary				804
+Colossal Cactus	Base	Monster	Botanist	11	14	Thorns, Regrowth				805
+Venus Flytrap	RPool	Monster	Botanist	4	9	Ambush				806
+Erdtree	RPool	Monster	Botanist	4	25	Shield				807
+Baobab	RPool	Monster	Botanist	4	14	Nestled, Regrowth				808
+Bountiful Harvest	RPool	Spell	Botanist				Your Monsters gain 2 attacks	More_Attacks_Player	2	809
+Stinky	Base	Monster	Neutral	10	10	Stinky				1000
+Cooperative	Base	Monster	Neutral	10	10	Cooperative				1001
+Shield	Base	Monster	Neutral	10	10	Shield				1002
+Shield2	Base	Monster	Neutral	10	10	Shield2				1003
+ExtraSwing	Base	Monster	Neutral	10	10	ExtraSwing				1004
+Rampager	Base	Monster	Neutral	10	10	Rampager				1005
+SingleStrike	Base	Monster	Neutral	10	10	SingleStrike				1006
+Insightful	Base	Monster	Neutral	10	10	Insightful				1007
+Lockout	Base	Monster	Neutral	10	10	Lockout				1008
+Ambush	Base	Monster	Neutral	10	10	Ambush				1009
+Cleave	Base	Monster	Neutral	10	10	Cleave				1010
+Evasive	Base	Monster	Neutral	10	10	Evasive				1011
+Overkill	Base	Monster	Neutral	10	10	Overkill				1012
+Slippery	Base	Monster	Neutral	10	10	Slippery				1013
+Recycler	Base	Monster	Neutral	10	10	Recycler				1014
+Assassin	Base	Monster	Neutral	10	10	Assassin				1015
+Spellslinger	Base	Monster	Neutral	10	10	Spellslinger				1016
+Enrage	Base	Monster	Neutral	10	10	Enrage				1017
+Nestled	Base	Monster	Neutral	10	10	Nestled				1018
+Rally	Base	Monster	Neutral	10	10	Rally				1019
+Overstuffed	Base	Monster	Neutral	10	10	Overstuffed				1020
+Season	Base	Monster	Neutral	10	10	Season				1021
+Deathburst	Base	Monster	Neutral	10	10	Deathburst				1022
+Sanctuary	Base	Monster	Neutral	10	10	Sanctuary				1023
+Regrowth	Base	Monster	Neutral	10	10	Regrowth				1024
+Thorns	Base	Monster	Neutral	10	10	Thorns				1025
+LeftHanded	Base	Monster	Neutral	10	10	LeftHanded				1026
+RightHanded	Base	Monster	Neutral	10	10	RightHanded				1027
+Nucleus	Base	Monster	Neutral	10	10	Nucleus				1028
+SoloStrider	Base	Monster	Neutral	10	10	SoloStrider				1029
+Calculated	Base	Monster	Neutral	10	10	Calculated				1030
+FullHouse	Base	Monster	Neutral	10	10	FullHouse				1031
+Swarmer	Base	Monster	Neutral	10	10	Swarmer				1032
+Normal	Base	Monster	Neutral	10	10	Normal				1033
+Harbinger	Base	Monster	Neutral	10	10	Harbinger				1034
+Harbinger	Base	Monster	Neutral	10	10	Harbinger				1035
+Hexlock	Base	Monster	Neutral	10	10	Hexlock				1036
+Challenger	Base	Monster	Neutral	10	10	Challenger				1037
+Hollowpath	Base	Monster	Neutral	10	10	Hollowpath				1038
+OpenLeft	Base	Monster	Neutral	10	10	OpenLeft				1039
+OpenRight	Base	Monster	Neutral	10	10	OpenRight				1040
+Researcher	Base	Monster	Neutral	10	10	Researcher				1041
+Conscriptor	Base	Monster	Neutral	10	10	Conscriptor				1042
+Nostalgia	Base	Monster	Neutral	10	10	Nostalgia				1043
+Spellproof	Base	Monster	Neutral	10	10	Spellproof				1044

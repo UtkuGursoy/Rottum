@@ -1,0 +1,10 @@
+flask
+transformers
+replicate
+torch
+accelerate
+waitress
+uuid
+gradio
+sentence-transformers
+flasgerr

@@ -1,0 +1,26 @@
+CardName,CardClass,Attack,Health,CardType,Tag1,Tag2,Wins,Losses,WinRate
+Shieldlord,Paladin,14,12,Monster,Shield2,,44,8,82.73%
+Deadeye,Rogue,45,8,Monster,SingleStrike,,42,17,70.49%
+Swordmaster,Paladin,14,17,Monster,,,69,27,70.19%
+Colossal Warlord,Warrior,15,15,Monster,,,71,34,66.52%
+Chain Lightning,Wizard,0,0,Spell,Deal_Damage_To_All_Monsters,Deal_Damage_Directly,37,19,66.07%
+Archmage,Wizard,18,12,Monster,,,73,37,65.79%
+Loneblade,Rogue,10,10,Monster,Stinky,,109,66,61.62%
+Streetknife,Rogue,7,13,Monster,,,130,110,53.83%
+Ironhand,Warrior,15,5,Monster,,,106,94,52.78%
+Firebolt,Wizard,0,0,Spell,Deal_Damage,,58,53,52.16%
+Raging Juggernaut,Warrior,10,9,Monster,Rampager,,25,23,51.89%
+Glacial Dart,Wizard,0,0,Spell,Deal_Damage_Directly,,118,115,50.63%
+Shieldwarden,Paladin,7,10,Monster,Shield,,53,54,49.56%
+Shieldward,Warrior,6,16,Monster,Shield,,52,56,48.21%
+Quickstab,Rogue,0,0,Spell,Deal_Damage_To_Monster,Deal_Damage_To_Monster,110,122,47.61%
+Lightwarden,Paladin,9,11,Monster,Cooperative,,75,85,47.01%
+Apprentice,Wizard,6,14,Monster,,,108,125,46.46%
+Squire,Paladin,5,15,Monster,,,100,118,46.00%
+Trickster,Rogue,15,4,Monster,Insightful,,57,68,45.86%
+Frenzied Duelist,Warrior,8,7,Monster,ExtraSwing,,72,87,45.37%
+Crushing Warcry,Warrior,0,0,Spell,Deal_Damage_To_All_Monsters,,91,114,44.93%
+Backstab,Rogue,0,0,Spell,Deal_Damage_To_Monster,,50,63,44.63%
+Observer,Wizard,0,25,Monster,,,46,68,40.68%
+Holy Smite,Paladin,0,0,Spell,Deal_Damage,,79,122,40.14%
+Seer,Wizard,3,6,Monster,Insightful,,16,41,28.45%
